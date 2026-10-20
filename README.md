@@ -4,7 +4,7 @@
 <p align="center">
   I build production software in C++ and Python — services, data systems, and large-scale algorithms.
   <br/>
-  🎓 B.Tech in Computer Science, IIT Palakkad &nbsp;·&nbsp; 🚀 Looking for software engineering roles
+  🎓 B.Tech in Computer Science, IIT Palakkad
 </p>
 
 <p align="center">
@@ -24,11 +24,11 @@
 
 ## 🚀 BP-MDS
 
-**[BP-MDS](https://github.com/CodeCraftsmanSandeep/BP-MDS)** (Bucket-Partitioned MDS) is an OpenMP and C++ solver for capacitated vehicle routing. As of publication, it is the first open-source result in the computer science literature to solve instances with **5 million customers**. Accepted at **ICPP 2026** 🇸🇬, Singapore. Research at IIT Madras under Prof. Rupesh Nasre.
+**[BP-MDS](https://github.com/CodeCraftsmanSandeep/BP-MDS)** (Bucket-Partitioned MDS) is an OpenMP and C++ solver for capacitated vehicle routing. As of publication, it is the first open-source result in the computer science literature to solve instances with **5 million customers**. Accepted at **ICPP 2026** 🇸🇬, Singapore. Research at IIT Madras.
 
 **Skills:** `C++` · `OpenMP` · `parallel algorithms` · `performance analysis` · `high-performance computing`
 
-[Project overview](https://codecraftsmansandeep.github.io/BP-MDS/) · [GitHub](https://github.com/CodeCraftsmanSandeep/BP-MDS) · [ACM paper](https://dl.acm.org/doi/10.1145/3832810.3832887)
+[Project overview](https://codecraftsmansandeep.github.io/BP-MDS/) · [Repository](https://github.com/CodeCraftsmanSandeep/BP-MDS) · [ACM paper](https://dl.acm.org/doi/10.1145/3832810.3832887)
 
 ## 🛠️ Skills
 
