@@ -54,7 +54,7 @@
 
 | Project | Skills |
 |:--------|:-------|
-| [Octopus Studio](https://github.com/CodeCraftsmanSandeep/octopus-studio) | Python, PostgreSQL, version control 🐙 |
+| [Octopus Studio](https://github.com/CodeCraftsmanSandeep/octopus-studio) | Design and AI first product studio. GitHub is code first 🐙 |
 | [Skip lists vs C++ `std::set`](https://github.com/CodeCraftsmanSandeep/skip-list) | C++, data structures, benchmarking 📊 |
 | [Simple Compiler Tool](https://github.com/CodeCraftsmanSandeep/Simple-Compiler-Tool) | C++, Lex, Yacc/Bison, compilers ⚙️ |
 | [expOS](https://github.com/CodeCraftsmanSandeep/Operating-Systems) | C/C++, scheduling, virtual memory, IPC 🧠 |
