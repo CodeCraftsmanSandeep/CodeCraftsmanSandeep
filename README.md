@@ -83,33 +83,74 @@ The same systems work also runs close to the hardware: GPUs, FPGAs, and multi-co
 <table>
   <tr>
     <td valign="top" width="50%">
-
-### Software work
-
-| Project | Focus |
-|:--------|:------|
-| [Octopus Studio](https://github.com/CodeCraftsmanSandeep/Octopus-Studio) | Design and AI first product studio. GitHub is code first 🐙 |
-| [Matrix AI Demo](https://github.com/CodeCraftsmanSandeep/Matrix-AI-Demo) | Multi-document LLM analysis with query decomposition 🧠 |
-| [AI Spam Filter](https://github.com/CodeCraftsmanSandeep/AI-Spam-Filter) | From-scratch Naive Bayes SMS classifier in Python 📩 |
-| [ML Movie Recommender](https://github.com/CodeCraftsmanSandeep/ML-Movie-Recommender-System) | Content-based recommender with TMDB metadata and Streamlit 🎬 |
-| [IoT Data Analysis](https://github.com/CodeCraftsmanSandeep/IOT-Data-Analysis) | Out-of-core sensor analytics with Dask and Parquet 📡 |
-
+      <h3>Software work</h3>
+      <table>
+        <tr>
+          <th align="left">Project</th>
+          <th align="left">Focus</th>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/CodeCraftsmanSandeep/Octopus-Studio">Octopus Studio</a></td>
+          <td>Design and AI first product studio. GitHub is code first 🐙</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/CodeCraftsmanSandeep/Matrix-AI-Demo">Matrix AI Demo</a></td>
+          <td>Multi-document LLM analysis with query decomposition 🧠</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/CodeCraftsmanSandeep/AI-Spam-Filter">AI Spam Filter</a></td>
+          <td>From-scratch Naive Bayes SMS classifier in Python 📩</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/CodeCraftsmanSandeep/ML-Movie-Recommender-System">ML Movie Recommender</a></td>
+          <td>Content-based recommender with TMDB metadata and Streamlit 🎬</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/CodeCraftsmanSandeep/IOT-Data-Analysis">IoT Data Analysis</a></td>
+          <td>Out-of-core sensor analytics with Dask and Parquet 📡</td>
+        </tr>
+      </table>
     </td>
     <td valign="top" width="50%">
-
-### Systems work
-
-| Project | Focus |
-|:--------|:------|
-| [BP-MDS](https://github.com/CodeCraftsmanSandeep/BP-MDS) | OpenMP and C++ CVRP solver for 5 million customers 🚀 |
-| [CUDA Warp Fold](https://github.com/CodeCraftsmanSandeep/CUDA-Warp-Fold) | CUDA reductions, dot products, and warp-stride kernels 🟢 |
-| [CUDA Parallel SSSP](https://github.com/CodeCraftsmanSandeep/CUDA-Parallel-SSSP) | GPU shortest paths for static graphs and dynamic inserts 🗺️ |
-| [CUDA Page Rank](https://github.com/CodeCraftsmanSandeep/CUDA-Page-Rank) | Serial baseline and GPU PageRank on directed graphs 📈 |
-| [Skip List](https://github.com/CodeCraftsmanSandeep/Skip-List) | C++ skip list library vs `std::set` 📊 |
-| [Simple Compiler Tool](https://github.com/CodeCraftsmanSandeep/Simple-Compiler-Tool) | Lex/Bison compiler frontend for a C-like language ⚙️ |
-| [FPGA Traffic Light](https://github.com/CodeCraftsmanSandeep/FPGA-Traffic-Light-Controller) | Verilog highway/crossroad controller on Zybo 🔷 |
-| [RISC-V Processor](https://github.com/CodeCraftsmanSandeep/RISC-V-Processor) | 64-bit 5-stage pipelined datapath in Verilog 🧩 |
-
+      <h3>Systems work</h3>
+      <table>
+        <tr>
+          <th align="left">Project</th>
+          <th align="left">Focus</th>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/CodeCraftsmanSandeep/BP-MDS">BP-MDS</a></td>
+          <td>OpenMP and C++ CVRP solver for 5 million customers 🚀</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/CodeCraftsmanSandeep/CUDA-Warp-Fold">CUDA Warp Fold</a></td>
+          <td>CUDA reductions, dot products, and warp-stride kernels 🟢</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/CodeCraftsmanSandeep/CUDA-Parallel-SSSP">CUDA Parallel SSSP</a></td>
+          <td>GPU shortest paths for static graphs and dynamic inserts 🗺️</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/CodeCraftsmanSandeep/CUDA-Page-Rank">CUDA Page Rank</a></td>
+          <td>Serial baseline and GPU PageRank on directed graphs 📈</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/CodeCraftsmanSandeep/Skip-List">Skip List</a></td>
+          <td>C++ skip list library vs <code>std::set</code> 📊</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/CodeCraftsmanSandeep/Simple-Compiler-Tool">Simple Compiler Tool</a></td>
+          <td>Lex/Bison compiler frontend for a C-like language ⚙️</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/CodeCraftsmanSandeep/FPGA-Traffic-Light-Controller">FPGA Traffic Light</a></td>
+          <td>Verilog highway/crossroad controller on Zybo 🔷</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/CodeCraftsmanSandeep/RISC-V-Processor">RISC-V Processor</a></td>
+          <td>64-bit 5-stage pipelined datapath in Verilog 🧩</td>
+        </tr>
+      </table>
     </td>
   </tr>
 </table>
