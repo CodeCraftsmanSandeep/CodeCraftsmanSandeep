@@ -85,7 +85,7 @@ The same systems work also runs close to the hardware: GPUs, FPGAs, and multi-co
     <td valign="top" width="50%">
       <h3>Software work</h3>
       <p><a href="https://github.com/CodeCraftsmanSandeep/Octopus-Studio"><strong>Octopus Studio</strong></a><br/>Design and AI first product studio. GitHub is code first 🐙</p>
-      <p><a href="https://github.com/CodeCraftsmanSandeep/Matrix-AI-Demo"><strong>Matrix AI Demo</strong></a><br/>Multi-document LLM analysis with query decomposition 🧠</p>
+      <p><a href="https://github.com/CodeCraftsmanSandeep/Matrix-AI"><strong>Matrix AI</strong></a><br/>Multi-document LLM analysis that turns text files into a comparison matrix 🧠</p>
       <p><a href="https://github.com/CodeCraftsmanSandeep/AI-Spam-Filter"><strong>AI Spam Filter</strong></a><br/>From-scratch Naive Bayes SMS classifier in Python 📩</p>
       <p><a href="https://github.com/CodeCraftsmanSandeep/ML-Movie-Recommender-System"><strong>ML Movie Recommender</strong></a><br/>Content-based recommender with TMDB metadata and Streamlit 🎬</p>
       <p><a href="https://github.com/CodeCraftsmanSandeep/IOT-Data-Analysis"><strong>IoT Data Analysis</strong></a><br/>Out-of-core sensor analytics with Dask and Parquet 📡</p>
