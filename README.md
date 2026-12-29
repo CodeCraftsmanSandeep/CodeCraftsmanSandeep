@@ -84,73 +84,22 @@ The same systems work also runs close to the hardware: GPUs, FPGAs, and multi-co
   <tr>
     <td valign="top" width="50%">
       <h3>Software work</h3>
-      <table>
-        <tr>
-          <th align="left">Project</th>
-          <th align="left">Focus</th>
-        </tr>
-        <tr>
-          <td><a href="https://github.com/CodeCraftsmanSandeep/Octopus-Studio">Octopus Studio</a></td>
-          <td>Design and AI first product studio. GitHub is code first 🐙</td>
-        </tr>
-        <tr>
-          <td><a href="https://github.com/CodeCraftsmanSandeep/Matrix-AI-Demo">Matrix AI Demo</a></td>
-          <td>Multi-document LLM analysis with query decomposition 🧠</td>
-        </tr>
-        <tr>
-          <td><a href="https://github.com/CodeCraftsmanSandeep/AI-Spam-Filter">AI Spam Filter</a></td>
-          <td>From-scratch Naive Bayes SMS classifier in Python 📩</td>
-        </tr>
-        <tr>
-          <td><a href="https://github.com/CodeCraftsmanSandeep/ML-Movie-Recommender-System">ML Movie Recommender</a></td>
-          <td>Content-based recommender with TMDB metadata and Streamlit 🎬</td>
-        </tr>
-        <tr>
-          <td><a href="https://github.com/CodeCraftsmanSandeep/IOT-Data-Analysis">IoT Data Analysis</a></td>
-          <td>Out-of-core sensor analytics with Dask and Parquet 📡</td>
-        </tr>
-      </table>
+      <p><a href="https://github.com/CodeCraftsmanSandeep/Octopus-Studio"><strong>Octopus Studio</strong></a><br/>Design and AI first product studio. GitHub is code first 🐙</p>
+      <p><a href="https://github.com/CodeCraftsmanSandeep/Matrix-AI-Demo"><strong>Matrix AI Demo</strong></a><br/>Multi-document LLM analysis with query decomposition 🧠</p>
+      <p><a href="https://github.com/CodeCraftsmanSandeep/AI-Spam-Filter"><strong>AI Spam Filter</strong></a><br/>From-scratch Naive Bayes SMS classifier in Python 📩</p>
+      <p><a href="https://github.com/CodeCraftsmanSandeep/ML-Movie-Recommender-System"><strong>ML Movie Recommender</strong></a><br/>Content-based recommender with TMDB metadata and Streamlit 🎬</p>
+      <p><a href="https://github.com/CodeCraftsmanSandeep/IOT-Data-Analysis"><strong>IoT Data Analysis</strong></a><br/>Out-of-core sensor analytics with Dask and Parquet 📡</p>
     </td>
     <td valign="top" width="50%">
       <h3>Systems work</h3>
-      <table>
-        <tr>
-          <th align="left">Project</th>
-          <th align="left">Focus</th>
-        </tr>
-        <tr>
-          <td><a href="https://github.com/CodeCraftsmanSandeep/BP-MDS">BP-MDS</a></td>
-          <td>OpenMP and C++ CVRP solver for 5 million customers 🚀</td>
-        </tr>
-        <tr>
-          <td><a href="https://github.com/CodeCraftsmanSandeep/CUDA-Warp-Fold">CUDA Warp Fold</a></td>
-          <td>CUDA reductions, dot products, and warp-stride kernels 🟢</td>
-        </tr>
-        <tr>
-          <td><a href="https://github.com/CodeCraftsmanSandeep/CUDA-Parallel-SSSP">CUDA Parallel SSSP</a></td>
-          <td>GPU shortest paths for static graphs and dynamic inserts 🗺️</td>
-        </tr>
-        <tr>
-          <td><a href="https://github.com/CodeCraftsmanSandeep/CUDA-Page-Rank">CUDA Page Rank</a></td>
-          <td>Serial baseline and GPU PageRank on directed graphs 📈</td>
-        </tr>
-        <tr>
-          <td><a href="https://github.com/CodeCraftsmanSandeep/Skip-List">Skip List</a></td>
-          <td>C++ skip list library vs <code>std::set</code> 📊</td>
-        </tr>
-        <tr>
-          <td><a href="https://github.com/CodeCraftsmanSandeep/Simple-Compiler-Tool">Simple Compiler Tool</a></td>
-          <td>Lex/Bison compiler frontend for a C-like language ⚙️</td>
-        </tr>
-        <tr>
-          <td><a href="https://github.com/CodeCraftsmanSandeep/FPGA-Traffic-Light-Controller">FPGA Traffic Light</a></td>
-          <td>Verilog highway/crossroad controller on Zybo 🔷</td>
-        </tr>
-        <tr>
-          <td><a href="https://github.com/CodeCraftsmanSandeep/RISC-V-Processor">RISC-V Processor</a></td>
-          <td>64-bit 5-stage pipelined datapath in Verilog 🧩</td>
-        </tr>
-      </table>
+      <p><a href="https://github.com/CodeCraftsmanSandeep/BP-MDS"><strong>BP-MDS</strong></a><br/>OpenMP and C++ CVRP solver for 5 million customers 🚀</p>
+      <p><a href="https://github.com/CodeCraftsmanSandeep/CUDA-Warp-Fold"><strong>CUDA Warp Fold</strong></a><br/>CUDA reductions, dot products, and warp-stride kernels 🟢</p>
+      <p><a href="https://github.com/CodeCraftsmanSandeep/CUDA-Parallel-SSSP"><strong>CUDA Parallel SSSP</strong></a><br/>GPU shortest paths for static graphs and dynamic inserts 🗺️</p>
+      <p><a href="https://github.com/CodeCraftsmanSandeep/CUDA-Page-Rank"><strong>CUDA Page Rank</strong></a><br/>Serial baseline and GPU PageRank on directed graphs 📈</p>
+      <p><a href="https://github.com/CodeCraftsmanSandeep/Skip-List"><strong>Skip List</strong></a><br/>C++ skip list library vs <code>std::set</code> 📊</p>
+      <p><a href="https://github.com/CodeCraftsmanSandeep/Simple-Compiler-Tool"><strong>Simple Compiler Tool</strong></a><br/>Lex/Bison compiler frontend for a C-like language ⚙️</p>
+      <p><a href="https://github.com/CodeCraftsmanSandeep/FPGA-Traffic-Light-Controller"><strong>FPGA Traffic Light</strong></a><br/>Verilog highway/crossroad controller on Zybo 🔷</p>
+      <p><a href="https://github.com/CodeCraftsmanSandeep/RISC-V-Processor"><strong>RISC-V Processor</strong></a><br/>64-bit 5-stage pipelined datapath in Verilog 🧩</p>
     </td>
   </tr>
 </table>
